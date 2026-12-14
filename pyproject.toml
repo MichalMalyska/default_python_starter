@@ -11,7 +11,7 @@ dev = [
     "pre-commit>=4.5.1,<5",
     "ruff>=0.15.10,<0.18",
     "pytest>=9.0.3,<10",
-    "complexipy>=8.3.0,<9",
+    "complexipy>=8.3.0,<10",
 ]
 
 [build-system]
